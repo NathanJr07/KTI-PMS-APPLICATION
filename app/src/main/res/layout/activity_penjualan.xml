@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <!-- === DITAMBAHKAN: BUTTON BACK === -->
+    <ImageButton
+        android:id="@+id/btn_back"
+        android:layout_width="49dp"
+        android:layout_height="57dp"
+        android:layout_marginTop="5dp"
+        android:background="@android:color/transparent"
+        android:src="@drawable/ic_arrow_back_black_24"
+        android:contentDescription="Kembali" />
+
+    <TextView
+        android:text="FORM PENJUALAN"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="22sp"
+        android:textColor="@color/black"
+        android:textStyle="bold"
+        android:layout_gravity="center"
+        android:padding="10dp"/>
+
+    <RadioGroup
+        android:id="@+id/rgStatusUser"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center">
+
+        <RadioButton
+            android:id="@+id/rbSemuaUsr"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Semua"
+            android:checked="true"
+            android:buttonTint="@color/black"/>
+
+        <RadioButton
+            android:id="@+id/rbBelumUsr"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Belum Disetujui"
+            android:layout_marginStart="20dp"
+            android:buttonTint="@color/red"/>
+
+        <RadioButton
+            android:id="@+id/rbDisetujuiUsr"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Disetujui"
+            android:layout_marginStart="20dp"
+            android:buttonTint="@color/green"/>
+
+    </RadioGroup>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvPenjualanUser"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="10dp"/>
+
+</LinearLayout>

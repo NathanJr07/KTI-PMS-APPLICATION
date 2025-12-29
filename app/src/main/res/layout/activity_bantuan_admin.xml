@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Judul Halaman -->
+
+    <ImageView
+        android:id="@+id/btnBackCreate"
+        android:layout_width="28dp"
+        android:layout_height="28dp"
+        android:layout_alignParentStart="true"
+        android:layout_marginStart="15dp"
+        android:layout_marginTop="20dp"
+        android:src="@drawable/ic_arrow_back_black"
+        app:tint="@color/black" />
+
+    <TextView
+        android:id="@+id/txtTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Bantuan dan Panduan"
+        android:paddingTop="20dp"
+        android:textSize="25sp"
+        android:textStyle="bold"
+        android:textColor="@color/green"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="20dp" />
+
+    <!-- ScrollView berisi semua konten -->
+    <ScrollView
+        android:layout_below="@id/txtTitle"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="20dp"
+        android:padding="20dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- BAGIAN 1 -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="1. Cara Menggunakan Aplikasi"
+                android:textStyle="bold"
+                android:textSize="18sp"
+                android:textColor="#000000"
+                android:layout_marginBottom="10dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Melihat Data Tanaman\nMasuk ke menu Data Tanaman lalu pilih tanaman yang ingin dilihat. Informasi lengkap akan muncul setelah dipilih atau dengan melakukan scan QR Code.\n\nScan QR Code\nTekan tombol scan di bagian bawah aplikasi, arahkan kamera ke QR Code pada tanaman, maka data tanaman akan langsung tampil."
+                android:textSize="15sp"
+                android:lineSpacingExtra="4dp"
+                android:textColor="#444444"
+                android:layout_marginBottom="25dp" />
+
+
+            <!-- BAGIAN 2 -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="2. Pengelolaan Data Tanaman (Admin)"
+                android:textStyle="bold"
+                android:textSize="18sp"
+                android:textColor="#000000"
+                android:layout_marginBottom="10dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Menambah Tanaman\nAdmin dapat menambah data tanaman melalui menu Data Tanaman → Tambah Tanaman. Isi semua data lalu simpan.\n\nMengedit Tanaman\nAdmin dapat memperbarui data tanaman melalui menu Ubah pada halaman detail.\n\nMenghapus Data\nAdmin dapat menghapus data tanaman yang tidak lagi digunakan."
+                android:textSize="15sp"
+                android:lineSpacingExtra="4dp"
+                android:textColor="#444444"
+                android:layout_marginBottom="25dp" />
+
+
+            <!-- BAGIAN 3 -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="3. Market / Penjualan"
+                android:textStyle="bold"
+                android:textSize="18sp"
+                android:textColor="#000000"
+                android:layout_marginBottom="10dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Mengajukan Penjualan\nMasuk ke menu Profil → Form Penjualan. Isi data seperti kode pohon, jenis pohon, tanggal tanam, lokasi, diameter, dan foto.\n\nVerifikasi Penjualan\nAdmin memproses dan memverifikasi pengajuan yang masuk melalui menu Market."
+                android:textSize="15sp"
+                android:lineSpacingExtra="4dp"
+                android:textColor="#444444"
+                android:layout_marginBottom="25dp" />
+
+
+            <!-- BAGIAN 4 -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="4. Riwayat Penjualan"
+                android:textStyle="bold"
+                android:textSize="18sp"
+                android:textColor="#000000"
+                android:layout_marginBottom="10dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Riwayat dapat diakses melalui menu Profil. Halaman ini menampilkan daftar pengajuan penjualan beserta statusnya: Menunggu, Diterima, atau Ditolak."
+                android:textSize="15sp"
+                android:lineSpacingExtra="4dp"
+                android:textColor="#444444"
+                android:layout_marginBottom="25dp" />
+
+
+            <!-- BAGIAN 5 -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="5. QR Code Tanaman"
+                android:textStyle="bold"
+                android:textSize="18sp"
+                android:textColor="#000000"
+                android:layout_marginBottom="10dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Membuat QR Code\nAdmin dapat membuat QR Code untuk setiap tanaman melalui menu Data Tanaman.\n\nSimpan atau Bagikan QR\nQR Code dapat disimpan ke galeri atau dibagikan.\n\nQR Tidak Terbaca\nPastikan QR tidak rusak, buram, atau dalam kondisi pencahayaan kurang."
+                android:textSize="15sp"
+                android:lineSpacingExtra="4dp"
+                android:textColor="#444444"
+                android:layout_marginBottom="25dp" />
+
+
+            <!-- BAGIAN 6 -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="6. Pengaturan Akun"
+                android:textStyle="bold"
+                android:textSize="18sp"
+                android:textColor="#000000"
+                android:layout_marginBottom="10dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Melihat Profil\nPengguna dapat melihat informasi akun pada menu Profil.\n\nUbah Profil\nData profil dapat diperbarui melalui menu Ubah Profil.\n\nLogout\nMenu logout tersedia pada bagian bawah halaman profil."
+                android:textSize="15sp"
+                android:lineSpacingExtra="4dp"
+                android:textColor="#444444"
+                android:layout_marginBottom="25dp" />
+
+
+            <!-- BAGIAN 7 -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="7. Pertanyaan Umum (FAQ)"
+                android:textStyle="bold"
+                android:textSize="18sp"
+                android:textColor="#000000"
+                android:layout_marginBottom="10dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Apakah saya bisa menjual pohon ke pihak lain selain PT Kutai Timber Indonesia?\nTidak. Sistem ini hanya digunakan untuk transaksi internal.\n\nApakah data penjualan dapat diedit setelah disimpan?\nYa, selama data belum diverifikasi.\n\nApakah QR Code bisa dipindai aplikasi lain?\nBisa, namun informasi lengkap hanya tersedia melalui aplikasi KTI-PMS."
+                android:textSize="15sp"
+                android:lineSpacingExtra="4dp"
+                android:textColor="#444444"
+                android:layout_marginBottom="25dp" />
+
+
+            <!-- BAGIAN 8 -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="8. Bantuan Teknis"
+                android:textStyle="bold"
+                android:textSize="18sp"
+                android:textColor="#000000"
+                android:layout_marginBottom="10dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Email: support@kti.co.id\nTelepon: (0541) 123-456\nAlamat: PT Kutai Timber Indonesia, Divisi Environmental System Management"
+                android:textSize="15sp"
+                android:lineSpacingExtra="4dp"
+                android:textColor="#444444" />
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</RelativeLayout>

@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal">
+
+        <!-- Gambar Pohon -->
+        <ImageView
+            android:id="@+id/detailImage"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/mahoni"
+            android:background="@drawable/rounded_image_bg"
+            android:contentDescription="Tree Image"/>
+
+        <!-- Nama Pohon -->
+        <TextView
+            android:id="@+id/tvName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Nama Pohon"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#2E7D32"
+            android:layout_marginTop="16dp"/>
+
+        <!-- Kode Pohon -->
+        <TextView
+            android:id="@+id/tvCode"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Kode: KTI-12002S"
+            android:textSize="16sp"
+            android:layout_marginTop="8dp"/>
+
+        <!-- Diameter Pohon -->
+        <TextView
+            android:id="@+id/tvDiameter"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Diameter: 115 cm"
+            android:textSize="16sp"
+            android:layout_marginTop="4dp"/>
+
+        <!-- Tanggal Tanam -->
+        <TextView
+            android:id="@+id/tvPlantDate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tanggal Tanam: 17 Agustus 2025"
+            android:textSize="16sp"
+            android:layout_marginTop="4dp"/>
+
+        <!-- Lokasi -->
+        <TextView
+            android:id="@+id/tvLocation"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Lokasi: -6.2088, 106.8456"
+            android:textSize="16sp"
+            android:layout_marginTop="4dp"/>
+
+        <!-- Penanggung Jawab -->
+        <TextView
+            android:id="@+id/tvPic"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Penanggung Jawab: PT. Kutai Timber Indonesia"
+            android:textSize="16sp"
+            android:layout_marginTop="4dp"/>
+
+        <!-- Deskripsi -->
+        <TextView
+            android:id="@+id/tvDesc"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Deskripsi Singkat Pohon"
+            android:textSize="16sp"
+            android:layout_marginTop="12dp"
+            android:lineSpacingExtra="2dp"/>
+
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,27 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/navigation_home"
+        android:icon="@drawable/ic_home"
+        android:title="Home" />
+
+    <item
+        android:id="@+id/navigation_data"
+        android:icon="@drawable/ic_tree"
+        android:title="Data" />
+
+    <item
+        android:id="@+id/navigation_scan"
+        android:title="" />  <!-- sekarang aktif -->
+
+    <item
+        android:id="@+id/navigation_market"
+        android:icon="@drawable/ic_cart"
+        android:title="Market" />
+
+    <item
+        android:id="@+id/navigation_profile"
+        android:icon="@drawable/ic_user"
+        android:title="Profile" />
+
+</menu>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- 1. Akses folder internal aplikasi -->
+    <files-path
+        name="internal_files"
+        path="." />
+
+    <!-- 2. Akses cache internal (sering dipakai untuk cropper) -->
+    <cache-path
+        name="internal_cache"
+        path="." />
+
+    <!-- 3. Akses external storage Android/data/.../files -->
+    <external-files-path
+        name="external_files"
+        path="Pictures" />
+
+    <!-- 4. Akses folder Download jika dibutuhkan -->
+    <external-path
+        name="external_download"
+        path="Download/" />
+
+    <!-- 5. Folder khusus untuk foto profil (internal) -->
+    <files-path
+        name="profile_images"
+        path="profile/" />
+
+</paths>
